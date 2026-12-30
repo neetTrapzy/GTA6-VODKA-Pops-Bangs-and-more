@@ -1,0 +1,18 @@
+Pops & Bangs Extended - Credits / Herkunft
+
+Mod: Pops & Bangs von nxnvvme (MIT), https://github.com/nxnvvme/pops-and-bangs - modified / angepasst.
+Addresses of some game functions / Adressen einiger Spielfunktionen: VISE (MIT), https://github.com/letilav0/VISE
+
+Sound: real recordings from Freesound, cut and processed / echte Aufnahmen, zugeschnitten und bearbeitet. Schnitte aus dem Projekt Heatwave (github.com/homophobiaa/heatwave).
+CC0 1.0:
+  Car Antilag - modusmogulus - https://freesound.org/s/797835/
+  S41-25 Car backfires; reverberant - craigsmith - https://freesound.org/s/675723/
+  BACKFIRE - CeebFrack - https://freesound.org/s/105351/
+  Car Pop - 2011Rhode - https://freesound.org/s/577252/
+  S012_Engine_Backfire_Mono - Pól - https://freesound.org/s/385935/
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/, bearbeitet):
+  Audi R8 Idling Reving Backfire - Jonas_Jocys - https://freesound.org/s/457733/
+  car pass by - afterfire crackle-tune - klankbeeld - https://freesound.org/s/873008/
+  Backfire - JustInvoke - https://freesound.org/s/446101/
+  Boosted Bang - moodyfingers - https://freesound.org/s/719206/
+  Lamborghini Sounds - JaimeLopes - https://freesound.org/s/564375/
